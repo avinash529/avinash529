@@ -2,7 +2,7 @@
 - 👀 I’m interested in ... coding
 - 🌱 I’m currently learning ... react.js
 - 💞️ I’m looking to collaborate on ... Full Stack Development
-- 💻 Working on Avodha
+- 💻 Working on 
 - 🌐 Portfolio ... https://avinashr-portfolio.vercel.app/
 - 📫 How to reach me ... (https://www.instagram.com/_.aviz_._/)
 
